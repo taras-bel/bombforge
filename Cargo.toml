@@ -1,0 +1,15 @@
+[package]
+name = "bombforge"
+version = "1.0.0"
+edition = "2021"
+description = "Recursive zip archive bomb builder/analyzer. Authorized use only."
+
+[[bin]]
+name = "bombforge"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+zip = { version = "0.6", default-features = false, features = ["deflate"] }
+flate2 = "1"

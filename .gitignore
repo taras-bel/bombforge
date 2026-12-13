@@ -1,0 +1,12 @@
+# Build artifacts
+/target/
+*.exe
+*.obj
+*.pdb
+
+# Local verification harness and artifacts (not published)
+verify.ps1
+*.zip
+zipcrypto_check.py
+test_lib.ps1
+update_registry*.ps1
